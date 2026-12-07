@@ -48,7 +48,7 @@
     "jsdom": "31.0.1",
     "eslint": "10.16.0",
     "@eslint/js": "10.0.1",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "@sitespeed.io/plugin": "1.0.2"
   },
   "scripts": {
